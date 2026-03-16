@@ -58,6 +58,52 @@ Task2Earn is a comprehensive platform connecting job seekers with job providers.
    npm run dev
    ```
 
+## How to Run the Project (Daily Workflow)
+
+To work on this project locally, you need to start **both** the backend and the frontend servers.
+
+1. **Start the Backend:**
+   Open a terminal, navigate to the `backend` folder, and run the server.
+   ```bash
+   cd backend
+   node server.js
+   ```
+   *(Keep this terminal open and running)*
+
+2. **Start the Frontend:**
+   Open a **second, separate terminal** in the main project folder (`TASK2EARNN`), and start Vite.
+   ```bash
+   npm run dev
+   ```
+   *(Keep this terminal open and running)*
+
+3. Open your browser and go to the link provided by Vite (usually `http://localhost:8080`).
+
+## How to Push to GitHub
+
+When you make changes to your code and want to save them to your GitHub repository, follow these standard Git commands from the root of your project:
+
+1. **Check the status of your changed files:**
+   ```bash
+   git status
+   ```
+
+2. **Add all your changed files to the staging area:**
+   ```bash
+   git add .
+   ```
+
+3. **Commit your changes with a descriptive message:**
+   ```bash
+   git commit -m "Description of what I changed"
+   ```
+
+4. **Push your committed changes to the main branch on GitHub:**
+   ```bash
+   git push origin main
+   ```
+
+
 ## Technologies Used
 
 - **Frontend**: React, Vite, Tailwind CSS, shadcn-ui, TypeScript, React Router
